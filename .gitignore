@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Protected EHR datasets (NEVER commit MIMIC-III/IV data)
+data/
+*.pkl
+
+# Large training logs, checkpoints & binary predictions
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.log
